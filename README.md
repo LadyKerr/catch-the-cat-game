@@ -18,7 +18,7 @@ cd catch-the-cat-game
 
 - Open `index.html` in your web browser to start the game.
 
-## How to Play
+## How to Play?
 - Open the game in your web browser.
 - Click the "Start Game" button to begin.
 - A cat image will appear and move to a new random position every second.
